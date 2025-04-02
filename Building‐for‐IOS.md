@@ -9,18 +9,28 @@ rm -rf .tmp/
 ### 2. Rebuild with XCFramework flag
 
 ```
-./ios.sh -x \
---enable-videotoolbox \
---enable-avfoundation \
---enable-zlib \
---enable-bzlib \
---enable-iconv \
---enable-audiotoolbox \
---enable-pic \
---enable-optimizations \
---enable-neon \
---enable-asm \
---enable-small
+./ios.sh \
+  --xcframework \
+  --enable-swscale \
+  --enable-videotoolbox \
+  --enable-avfoundation \
+  --enable-zlib \
+  --enable-bzlib \
+  --enable-iconv \
+  --enable-audiotoolbox \
+  --enable-pic \
+  --enable-optimizations \
+  --enable-neon \
+  --enable-asm \
+  --enable-small \
+  --disable-debug \
+  --disable-programs \
+  --disable-postproc \
+  --disable-doc \
+  --disable-htmlpages \
+  --disable-manpages \
+  --disable-podpages \
+  --disable-txtpages
 ```
 
 ### 3. Zip output files
