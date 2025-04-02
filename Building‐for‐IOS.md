@@ -11,25 +11,12 @@ rm -rf .tmp/
 ```
 ./ios.sh \
   --xcframework \
-  --enable-videotoolbox \
-  --enable-avfoundation \
-  --enable-zlib \
-  --enable-bzlib \
-  --enable-iconv \
-  --enable-audiotoolbox \
-  --enable-pic \
-  --enable-optimizations \
-  --enable-neon \
-  --enable-asm \
-  --enable-small \
-  --disable-debug \
-  --disable-programs \
-  --disable-postproc \
-  --disable-doc \
-  --disable-htmlpages \
-  --disable-manpages \
-  --disable-podpages \
-  --disable-txtpages
+  --enable-ios-videotoolbox \
+  --enable-ios-avfoundation \
+  --enable-ios-zlib \
+  --enable-ios-bzip2 \
+  --enable-ios-libiconv \
+  --enable-ios-audiotoolbox
 ```
 
 ### 3. Zip output files
