@@ -11,7 +11,6 @@ rm -rf .tmp/
 ```
 ./ios.sh \
   --xcframework \
-  --enable-swscale \
   --enable-videotoolbox \
   --enable-avfoundation \
   --enable-zlib \
