@@ -10,7 +10,6 @@ rm -rf .tmp/
 
 ```
 ./ios.sh -x \
---enable-swscale \
 --enable-videotoolbox \
 --enable-avfoundation \
 --enable-zlib \
