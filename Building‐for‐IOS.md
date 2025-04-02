@@ -1,18 +1,18 @@
 # Create release assets
-## 1. Clean previous build
+### 1. Clean previous build
 
 ```
 rm -rf prebuilt/
 rm -rf .tmp/
 ```
 
-## 2. Rebuild with XCFramework flag
+### 2. Rebuild with XCFramework flag
 
 ```
 ./ios.sh -x
 ```
 
-## 3. Zip output files
+### 3. Zip output files
 
 ```
 cd prebuilt/bundle-apple-xcframework-ios
@@ -33,7 +33,7 @@ https://github.com/getnexar/ffmpeg-kit/releases/download/v6.x.y/ffmpeg-kit-min-6
 
 # Update CocoaPods dependency
 
-1. Update `ffmpeg-kit-ios-min.podspec`
+### 1. Update `ffmpeg-kit-ios-min.podspec`
 
 ```
 Pod::Spec.new do |s|
@@ -75,7 +75,7 @@ Pod::Spec.new do |s|
   ]
 end
 ```
-2. Verify changes
+### 2. Verify changes
 
 ```
 pod spec lint ffmpeg-kit-ios-min.podspec
